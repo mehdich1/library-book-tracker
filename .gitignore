@@ -1,0 +1,6 @@
+# Ignore the CSV file that stores data
+books.csv
+
+# Python cache files
+__pycache__/
+*.pyc
